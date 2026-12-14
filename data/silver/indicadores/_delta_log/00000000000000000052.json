@@ -1,0 +1,1 @@
+{"commitInfo":{"timestamp":1797291354482,"operation":"VACUUM END","operationParameters":{"status":"COMPLETED"},"engineInfo":"delta-rs:py-1.7.0","txnId":"30c4e3f3-ce5e-4f11-b4fb-cb5c33754aa8","clientVersion":"delta-rs.py-1.7.0","operationMetrics":{"numDeletedFiles":18,"numVacuumedDirectories":0}}}
